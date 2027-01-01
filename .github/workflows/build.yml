@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - run: unzip -q voidguillotine-2.0.0-fabric-26.3-source.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -12,8 +13,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.9.4'
-      - run: gradle build
+      - run: gradle -p project build
       - uses: actions/upload-artifact@v4
         with:
           name: voidguillotine-jar
-          path: build/libs/
+          path: project/build/libs/
