@@ -1,11 +1,11 @@
-name: build-fix1
+name: build-fix
 on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: ls -l *.zip && unzip -q voidguillotine-fix1.zip -d project
+      - run: unzip -q "$(ls voidguillotine-fix*.zip | sort -V | tail -1)" -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
