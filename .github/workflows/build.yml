@@ -1,11 +1,11 @@
-name: build
+name: build-fix1
 on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q voidguillotine-2.0.0-fabric-26.3-source.zip -d project
+      - run: ls -l *.zip && unzip -q voidguillotine-fix1.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
