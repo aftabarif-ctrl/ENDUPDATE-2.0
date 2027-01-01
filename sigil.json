@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "voidguillotine:void_sigil"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "voidguillotine:void_sigil"
+    },
+    "title": {
+      "translate": "advancements.voidguillotine.sigil.title"
+    },
+    "description": {
+      "translate": "advancements.voidguillotine.sigil.description"
+    },
+    "frame": "task"
+  },
+  "parent": "voidguillotine:warden"
+}

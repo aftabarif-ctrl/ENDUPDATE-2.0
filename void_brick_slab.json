@@ -1,8 +1,14 @@
 {
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "voidguillotine:block/void_bricks",
-    "top": "voidguillotine:block/void_bricks",
-    "side": "voidguillotine:block/void_bricks"
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": "voidguillotine:void_bricks"
+  },
+  "result": {
+    "id": "voidguillotine:void_brick_slab",
+    "count": 6
   }
 }

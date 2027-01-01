@@ -1,8 +1,18 @@
 {
-  "parent": "minecraft:block/cube_bottom_top",
-  "textures": {
-    "top": "voidguillotine:block/void_altar_top",
-    "side": "voidguillotine:block/void_altar_side",
-    "bottom": "voidguillotine:block/void_stone"
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CEC",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "C": "voidguillotine:void_crystal",
+    "E": "minecraft:ender_eye",
+    "B": "voidguillotine:void_bricks"
+  },
+  "result": {
+    "id": "voidguillotine:void_altar",
+    "count": 1
   }
 }

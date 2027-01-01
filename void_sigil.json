@@ -1,6 +1,18 @@
 {
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "voidguillotine:item/void_sigil"
- }
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "OEO",
+    "ECE",
+    "OEO"
+  ],
+  "key": {
+    "O": "minecraft:crying_obsidian",
+    "E": "minecraft:ender_eye",
+    "C": "voidguillotine:void_crystal"
+  },
+  "result": {
+    "id": "voidguillotine:void_sigil",
+    "count": 1
+  }
 }

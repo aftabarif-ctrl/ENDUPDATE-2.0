@@ -1,0 +1,17 @@
+{
+  "values": [
+    "voidguillotine:void_ore",
+    "voidguillotine:void_crystal_cluster",
+    "voidguillotine:void_crystal_block",
+    "voidguillotine:void_alloy_block",
+    "voidguillotine:void_stone",
+    "voidguillotine:void_bricks",
+    "voidguillotine:chiseled_void_bricks",
+    "voidguillotine:void_pillar",
+    "voidguillotine:void_brick_stairs",
+    "voidguillotine:void_brick_slab",
+    "voidguillotine:void_brick_wall",
+    "voidguillotine:void_lantern",
+    "voidguillotine:void_altar"
+  ]
+}

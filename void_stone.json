@@ -1,6 +1,15 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "voidguillotine:block/void_stone"
-  }
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voidguillotine:void_stone"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voidguillotine:blocks/void_stone"
 }

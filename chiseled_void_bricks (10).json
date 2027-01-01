@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voidguillotine:chiseled_void_bricks"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voidguillotine:blocks/chiseled_void_bricks"
+}

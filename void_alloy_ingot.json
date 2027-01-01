@@ -1,6 +1,14 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "voidguillotine:item/void_alloy_ingot"
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "voidguillotine:raw_void",
+    "voidguillotine:raw_void",
+    "voidguillotine:void_crystal",
+    "voidguillotine:void_crystal",
+    "minecraft:netherite_scrap"
+  ],
+  "result": {
+    "id": "voidguillotine:void_alloy_ingot",
+    "count": 2
   }
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voidguillotine:void_pillar"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voidguillotine:blocks/void_pillar"
+}

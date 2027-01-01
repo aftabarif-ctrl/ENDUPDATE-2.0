@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "voidguillotine:void_brick_wall"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "voidguillotine:blocks/void_brick_wall"
+}

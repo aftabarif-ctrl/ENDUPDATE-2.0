@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "voidguillotine:warden_core"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "voidguillotine:warden_core"
+    },
+    "title": {
+      "translate": "advancements.voidguillotine.warden.title"
+    },
+    "description": {
+      "translate": "advancements.voidguillotine.warden.description"
+    },
+    "frame": "goal"
+  },
+  "parent": "voidguillotine:alloy"
+}

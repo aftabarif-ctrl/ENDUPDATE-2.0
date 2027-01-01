@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "voidguillotine:void_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "voidguillotine:void_crystal"
+    },
+    "title": {
+      "translate": "advancements.voidguillotine.root.title"
+    },
+    "description": {
+      "translate": "advancements.voidguillotine.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:gui/advancements/backgrounds/end"
+  }
+}

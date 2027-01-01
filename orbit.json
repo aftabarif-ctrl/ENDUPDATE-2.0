@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "voidguillotine:void_orbit"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "voidguillotine:void_orbit"
+    },
+    "title": {
+      "translate": "advancements.voidguillotine.orbit.title"
+    },
+    "description": {
+      "translate": "advancements.voidguillotine.orbit.description"
+    },
+    "frame": "goal"
+  },
+  "parent": "voidguillotine:executioner"
+}

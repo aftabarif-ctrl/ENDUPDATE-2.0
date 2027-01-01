@@ -1,6 +1,15 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "voidguillotine:block/chiseled_void_bricks"
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "key": {
+    "S": "voidguillotine:void_brick_slab"
+  },
+  "result": {
+    "id": "voidguillotine:chiseled_void_bricks",
+    "count": 1
   }
 }

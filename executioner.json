@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "voidguillotine:executioner_core"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "voidguillotine:executioner_core"
+    },
+    "title": {
+      "translate": "advancements.voidguillotine.executioner.title"
+    },
+    "description": {
+      "translate": "advancements.voidguillotine.executioner.description"
+    },
+    "frame": "challenge"
+  },
+  "parent": "voidguillotine:sigil"
+}
