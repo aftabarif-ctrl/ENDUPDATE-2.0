@@ -1,30 +1,6 @@
 {
-  "variants": {
-    "facing=down": {
-      "model": "voidguillotine:block/void_crystal_cluster",
-      "x": 180
-    },
-    "facing=east": {
-      "model": "voidguillotine:block/void_crystal_cluster",
-      "x": 90,
-      "y": 90
-    },
-    "facing=north": {
-      "model": "voidguillotine:block/void_crystal_cluster",
-      "x": 90
-    },
-    "facing=south": {
-      "model": "voidguillotine:block/void_crystal_cluster",
-      "x": 90,
-      "y": 180
-    },
-    "facing=up": {
-      "model": "voidguillotine:block/void_crystal_cluster"
-    },
-    "facing=west": {
-      "model": "voidguillotine:block/void_crystal_cluster",
-      "x": 90,
-      "y": 270
-    }
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "voidguillotine:block/void_crystal_cluster"
   }
 }

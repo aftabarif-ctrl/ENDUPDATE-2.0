@@ -1,13 +1,8 @@
 {
-  "variants": {
-    "type=bottom": {
-      "model": "voidguillotine:block/void_brick_slab"
-    },
-    "type=double": {
-      "model": "voidguillotine:block/void_bricks"
-    },
-    "type=top": {
-      "model": "voidguillotine:block/void_brick_slab_top"
-    }
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "voidguillotine:block/void_bricks",
+    "top": "voidguillotine:block/void_bricks",
+    "side": "voidguillotine:block/void_bricks"
   }
 }

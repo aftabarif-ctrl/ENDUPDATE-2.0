@@ -1,7 +1,8 @@
 {
-  "variants": {
-    "": {
-      "model": "voidguillotine:block/void_altar"
-    }
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "voidguillotine:block/void_altar_top",
+    "side": "voidguillotine:block/void_altar_side",
+    "bottom": "voidguillotine:block/void_stone"
   }
 }

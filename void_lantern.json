@@ -1,10 +1,6 @@
 {
-  "variants": {
-    "hanging=false": {
-      "model": "voidguillotine:block/void_lantern"
-    },
-    "hanging=true": {
-      "model": "voidguillotine:block/void_lantern_hanging"
-    }
+  "parent": "minecraft:block/template_lantern",
+  "textures": {
+    "lantern": "voidguillotine:block/void_lantern"
   }
 }

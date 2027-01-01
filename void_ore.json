@@ -1,7 +1,6 @@
 {
-  "variants": {
-    "": {
-      "model": "voidguillotine:block/void_ore"
-    }
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "voidguillotine:block/void_ore"
   }
 }
