@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "voidguillotine:item/singularity_staff"
+  },
+  "oversized_in_gui": false
+}

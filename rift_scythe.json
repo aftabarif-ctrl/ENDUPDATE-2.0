@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "voidguillotine:item/rift_scythe"
+  },
+  "oversized_in_gui": false
+}

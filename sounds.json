@@ -1,0 +1,126 @@
+{
+ "throw": {
+  "subtitle": "subtitles.voidguillotine.throw",
+  "sounds": [
+   "voidguillotine:throw"
+  ]
+ },
+ "impact": {
+  "subtitle": "subtitles.voidguillotine.impact",
+  "sounds": [
+   "voidguillotine:impact"
+  ]
+ },
+ "catch": {
+  "subtitle": "subtitles.voidguillotine.catch",
+  "sounds": [
+   "voidguillotine:catch"
+  ]
+ },
+ "overload": {
+  "subtitle": "subtitles.voidguillotine.overload",
+  "sounds": [
+   "voidguillotine:overload"
+  ]
+ },
+ "powerdown": {
+  "subtitle": "subtitles.voidguillotine.powerdown",
+  "sounds": [
+   "voidguillotine:powerdown"
+  ]
+ },
+ "hum": {
+  "subtitle": "subtitles.voidguillotine.hum",
+  "sounds": [
+   "voidguillotine:hum"
+  ]
+ },
+ "dash": {
+  "subtitle": "subtitles.voidguillotine.dash",
+  "sounds": [
+   "voidguillotine:dash"
+  ]
+ },
+ "rupture": {
+  "subtitle": "subtitles.voidguillotine.rupture",
+  "sounds": [
+   "voidguillotine:rupture"
+  ]
+ },
+ "sweep": {
+  "subtitle": "subtitles.voidguillotine.sweep",
+  "sounds": [
+   "voidguillotine:sweep"
+  ]
+ },
+ "orb": {
+  "subtitle": "subtitles.voidguillotine.orb",
+  "sounds": [
+   "voidguillotine:orb"
+  ]
+ },
+ "block_shard": {
+  "subtitle": "subtitles.voidguillotine.block_shard",
+  "sounds": [
+   "voidguillotine:block_shard"
+  ]
+ },
+ "regen": {
+  "subtitle": "subtitles.voidguillotine.regen",
+  "sounds": [
+   "voidguillotine:regen"
+  ]
+ },
+ "roar": {
+  "subtitle": "subtitles.voidguillotine.roar",
+  "sounds": [
+   "voidguillotine:roar"
+  ]
+ },
+ "teleport": {
+  "subtitle": "subtitles.voidguillotine.teleport",
+  "sounds": [
+   "voidguillotine:teleport"
+  ]
+ },
+ "spike": {
+  "subtitle": "subtitles.voidguillotine.spike",
+  "sounds": [
+   "voidguillotine:spike"
+  ]
+ },
+ "singularity": {
+  "subtitle": "subtitles.voidguillotine.singularity",
+  "sounds": [
+   "voidguillotine:singularity"
+  ]
+ },
+ "slam": {
+  "subtitle": "subtitles.voidguillotine.slam",
+  "sounds": [
+   "voidguillotine:slam"
+  ]
+ },
+ "death": {
+  "subtitle": "subtitles.voidguillotine.death",
+  "sounds": [
+   "voidguillotine:death"
+  ]
+ },
+ "music_boss": {
+  "sounds": [
+   {
+    "name": "voidguillotine:music_boss",
+    "stream": true
+   }
+  ]
+ },
+ "music_enraged": {
+  "sounds": [
+   {
+    "name": "voidguillotine:music_enraged",
+    "stream": true
+   }
+  ]
+ }
+}

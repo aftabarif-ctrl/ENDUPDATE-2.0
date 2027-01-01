@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "voidguillotine:item/void_blade"
+  },
+  "oversized_in_gui": false
+}

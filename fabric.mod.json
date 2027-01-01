@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "voidguillotine",
+	"version": "${version}",
+	"name": "Void Guillotine: Void Expansion",
+	"description": "Two void bosses, five legendary weapons, new blocks and End structures.",
+	"authors": ["You"],
+	"license": "MIT",
+	"icon": "assets/voidguillotine/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.voidguillotine.VoidGuillotine"],
+		"client": ["dev.voidguillotine.client.VoidGuillotineClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
